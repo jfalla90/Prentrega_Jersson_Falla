@@ -1,4 +1,4 @@
-# Prentrega_Jersson_Falla
+# Preentrega_Jersson_Falla
 
 Nombre del caso: Curador de Datos Curiosos (Cat Facts). Trigger: Schedule (Programación automática cada día).
 
